@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 906b65101782cac40a77eb0fb1dfc411, type: 3}
+  m_Name: Hard
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultyProfile
+  difficulty: 2
+  hintDelaySeconds: 120
+  hintDetailLevel: 0
+  showExactObjectiveMarkers: 0
+  showApproximateObjectiveArea: 0
+  highlightImportantInteractables: 0
+  showGeneratorStepAssistance: 0
+  showCodeClueAssistance: 0
+  questDescriptionDetail: 0
+  autoRecordCluesInJournal: 0
+  description: Minimal objectives and no search markers. Revisit field documents and work out the procedure yourself. Directional hint after 120 s without progress.
+  clues:
+  - sceneSlot: 1
+    label: Air System
+    routeLabel: AIR
+  - sceneSlot: 2
+    label: Water System
+    routeLabel: WATER
+  - sceneSlot: 3
+    label: Pressure System
+    routeLabel: PRESSURE
+  - sceneSlot: 4
+    label: Ore System
+    routeLabel: ORE
+  maintenancePageOne: "Restart procedure \xB7 Part A"
+  codeHint: Find both technical log pages near the mining equipment.

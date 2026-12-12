@@ -1,0 +1,472 @@
+LANGUAGE: ENGLISH	NGÔN NGỮ: TIẾNG VIỆT
+LANGUAGE	Ngôn ngữ
+CAMPAIGN	CHIẾN DỊCH
+CHAPTER SELECT	CHỌN CHƯƠNG
+SELECT CHAPTER	CHỌN CHƯƠNG
+SELECT DIFFICULTY	CHỌN ĐỘ KHÓ
+CONTINUE	TIẾP TỤC
+SETTINGS	CÀI ĐẶT
+EXIT	THOÁT
+CANCEL	HỦY
+APPLY	ÁP DỤNG
+BACK	QUAY LẠI
+CHAPTER	CHƯƠNG
+PLAY CHAPTER	CHƠI CHƯƠNG
+UNLOCKED	ĐÃ MỞ KHÓA
+LOCKED	ĐANG KHÓA
+COMING SOON	SẮP RA MẮT
+THE ENTRANCE	LỐI VÀO
+THE ANCIENT TOMB	LĂNG MỘ CỔ
+THE FINAL CHAMBER	GIAN PHÒNG CUỐI
+GRAPHICS SETTINGS	CÀI ĐẶT ĐỒ HỌA
+AUDIO SETTINGS	CÀI ĐẶT ÂM THANH
+INTERFACE SETTINGS	CÀI ĐẶT GIAO DIỆN
+GAMEPLAY SETTINGS	CÀI ĐẶT LỐI CHƠI
+KEYBOARD CONTROLS	ĐIỀU KHIỂN BÀN PHÍM
+MOUSE SENSITIVITY	ĐỘ NHẠY CHUỘT
+GRAPHICS	ĐỒ HỌA
+AUDIO	ÂM THANH
+CONTROLS	ĐIỀU KHIỂN
+INTERFACE	GIAO DIỆN
+GAMEPLAY	LỐI CHƠI
+Crosshair	Tâm ngắm
+HUDO Pacity	Độ mờ HUD
+HUD Opacity	Độ mờ HUD
+Objective	Mục tiêu
+Objectives	Mục tiêu
+Master Volume	Âm lượng tổng
+Music Volume	Âm lượng nhạc
+Ambient Volume	Âm lượng môi trường
+SFX Volume	Âm lượng hiệu ứng
+Invert Camera	Đảo hướng camera
+Show Hints	Hiện gợi ý
+Show Tutorial	Hiện hướng dẫn
+Subtitle	Phụ đề
+Display	Hiển thị
+Resolution	Độ phân giải
+AspectRatio	Tỷ lệ khung hình
+Refresh Rate	Tần số quét
+Overall Quality	Chất lượng tổng thể
+FullScrenen	Toàn màn hình
+Fullscreen	Toàn màn hình
+Windowed	Cửa sổ
+RESET KEYS	ĐẶT LẠI PHÍM
+MOVE FORWARD	ĐI TỚI
+MOVE BACKWARD	ĐI LÙI
+MOVE LEFT	SANG TRÁI
+MOVE RIGHT	SANG PHẢI
+INTERACT	TƯƠNG TÁC
+JUMP	NHẢY
+RUN	CHẠY
+PAUSE	TẠM DỪNG
+PAUSED	ĐANG TẠM DỪNG
+RESUME	TIẾP TỤC
+RESTART MISSION	CHƠI LẠI NHIỆM VỤ
+MAIN MENU	MENU CHÍNH
+Mission paused	Đã tạm dừng
+PRESS...	NHẤN PHÍM…
+PRESS E TO	NHẤN E ĐỂ
+Press E to access terminal	Nhấn E để truy cập thiết bị đầu cuối
+CLOSE	ĐÓNG
+RESET	ĐẶT LẠI
+HINT	GỢI Ý
+START	BẮT ĐẦU
+END	KẾT THÚC
+Easy	Dễ
+Normal	Thường
+Hard	Khó
+Low	Thấp
+Medium	Trung bình
+High	Cao
+Very High	Rất cao
+Ultra	Tối đa
+ACCESS GRANTED	ĐÃ CẤP QUYỀN TRUY CẬP
+ACCESS DENIED	TRUY CẬP BỊ TỪ CHỐI
+CONFIGURATION ERROR · NO ACTIVE CODE	LỖI CẤU HÌNH · CHƯA CÓ MÃ
+Configuration error.	Lỗi cấu hình.
+ONLINE	HOẠT ĐỘNG
+OFFLINE	NGOẠI TUYẾN
+MISSION COMPLETE	HOÀN THÀNH NHIỆM VỤ
+MISSION COMPLETED	HOÀN THÀNH NHIỆM VỤ
+MISSION FAILED	NHIỆM VỤ THẤT BẠI
+EMPTY SLOT	Ô TRỐNG
+Select an item to view details.	Chọn vật phẩm để xem chi tiết.
+QUANTITY	SỐ LƯỢNG
+INVENTORY	TÚI ĐỒ
+BACKPACK	BALO
+HEALTH	MÁU
+AMMO	ĐẠN
+MINIMAP	BẢN ĐỒ NHỎ
+MAP	BẢN ĐỒ
+CHECKPOINT	ĐIỂM LƯU
+GENERATOR CONTROL PANEL	BẢNG ĐIỀU KHIỂN MÁY PHÁT
+Forest Access Terminal	Thiết bị đầu cuối lối vào rừng
+Worker journal	Nhật ký công nhân
+Maintenance log	Nhật ký bảo trì
+Technical document	Tài liệu kỹ thuật
+Investigate the outpost	Điều tra tiền đồn
+Recover the missing fuse	Tìm cầu chì còn thiếu
+Restore generator power	Khôi phục điện từ máy phát
+Recover the security code	Tìm mã an ninh
+Unlock the gate and reach the cave	Mở cổng và đến hang
+Read the worker journal in the outpost.	Đọc nhật ký công nhân ở tiền đồn.
+Check the supply shed for a spare fuse.	Tìm cầu chì dự phòng trong kho vật tư.
+Consult the procedure beside the generator.	Đọc quy trình cạnh máy phát.
+Read all four equipment tags and the maintenance log.	Đọc cả bốn nhãn thiết bị và nhật ký bảo trì.
+Use the terminal, then follow the trail beyond the gate.	Dùng thiết bị đầu cuối rồi đi theo đường mòn bên kia cổng.
+Spare fuse recovered	Đã tìm thấy cầu chì dự phòng
+Spare fuse → supply shed.	Cầu chì dự phòng → kho vật tư.
+Hint available in	Gợi ý sẽ có sau
+s without progress.	giây nếu không có tiến triển.
+The maintenance log defines the equipment order.	Nhật ký bảo trì ghi thứ tự thiết bị.
+Generator online · terminal powered	Máy phát hoạt động · thiết bị đầu cuối đã có điện
+Security gate unlocked · reach the cave	Đã mở khóa cổng an ninh · hãy đến hang
+Worker journal read · find the spare fuse	Đã đọc nhật ký · hãy tìm cầu chì dự phòng
+Code clues collected – return to terminal	Đã thu thập manh mối mã · quay lại thiết bị đầu cuối
+Return to the terminal	Quay lại thiết bị đầu cuối
+Cave entrance reached	Đã đến cửa hang
+OFFLINE · fuse socket empty	NGOẠI TUYẾN · chưa lắp cầu chì
+IRON DEPTH / ROUTE	IRON DEPTH / LỘ TRÌNH
+Cyan player   /   Amber objective	Xanh: người chơi / Vàng: mục tiêu
+RESTORE THE IRON DEPTH POWER GRID	KHÔI PHỤC LƯỚI ĐIỆN IRON DEPTH
+MAINTENANCE KIT	BỘ DỤNG CỤ BẢO TRÌ
+Select a service procedure	Chọn quy trình bảo trì
+Easy · 4 leads, 1 fault	Dễ · 4 dây, 1 lỗi
+Normal · 6 leads, 2 faults	Thường · 6 dây, 2 lỗi
+Hard · split technical records	Khó · hồ sơ kỹ thuật tách riêng
+START MISSION	BẮT ĐẦU NHIỆM VỤ
+Industrial power distribution panel	Bảng phân phối điện công nghiệp
+MAIN BREAKER	CẦU DAO CHÍNH
+CONTINUITY / ROUTING	THÔNG MẠCH / ĐẤU DÂY
+REPLACE CABLE	THAY DÂY
+TEST CIRCUIT	KIỂM TRA MẠCH
+Drag from left to right. Click a destination to unplug.	Kéo từ trái sang phải. Bấm đầu đích để tháo dây.
+CONTINUITY	THÔNG MẠCH
+ROUTING	ĐẤU DÂY
+BREAKER ON	CẦU DAO BẬT
+BREAKER OFF	CẦU DAO TẮT
+Cable	Dây
+Spare leads	DÂY DỰ PHÒNG
+OPEN CIRCUIT	HỞ MẠCH
+PASS	ĐẠT
+UNTESTED	CHƯA KIỂM TRA
+Meter ready	Đã có đồng hồ đo
+Meter missing	Chưa có đồng hồ đo
+Spare	Dự phòng
+Multimeter	ĐỒNG HỒ VẠN NĂNG
+Investigate the abandoned railway	Điều tra đường ray bỏ hoang
+Recover maintenance equipment	Tìm dụng cụ bảo trì
+Diagnose the electrical panel	Chẩn đoán bảng điện
+Repair and reconnect the circuit	Sửa và đấu lại mạch điện
+Open the blast door and reach the deep mine	Mở cửa chống nổ và vào sâu trong mỏ
+read railway log	đọc nhật ký đường ray
+take multimeter	lấy đồng hồ vạn năng
+take spare cable	lấy dây dự phòng
+read source schematic	đọc sơ đồ đầu nguồn
+read destination schematic	đọc sơ đồ đầu đích
+access power panel	truy cập bảng điện
+Multimeter recovered	Đã lấy đồng hồ vạn năng
+Spare cable recovered	Đã lấy dây dự phòng
+SOURCE / SIGNAL	ĐẦU NGUỒN / TÍN HIỆU
+DESTINATION / REQUIRED SIGNAL	ĐẦU ĐÍCH / TÍN HIỆU YÊU CẦU
+RECOVER MULTIMETER AND SPARE CABLE	TÌM ĐỒNG HỒ ĐO VÀ DÂY DỰ PHÒNG
+READ THE RAILWAY LOG FIRST	ĐỌC NHẬT KÝ ĐƯỜNG RAY TRƯỚC
+CONTINUITY MODE · click a source cable	CHẾ ĐỘ THÔNG MẠCH · bấm một dây nguồn
+ROUTING MODE · drag source to destination	CHẾ ĐỘ ĐẤU DÂY · kéo từ nguồn đến đích
+Select a cable in continuity mode.	Chọn một dây ở chế độ thông mạch.
+READ THE REQUIRED TECHNICAL RECORDS FIRST	ĐỌC CÁC HỒ SƠ KỸ THUẬT BẮT BUỘC TRƯỚC
+Power restored · blast door opening	Đã khôi phục điện · cửa chống nổ đang mở
+Hint charging. Recheck local records.	Gợi ý chưa sẵn sàng. Hãy xem lại hồ sơ.
+Search the abandoned railway for the incident log.	Tìm nhật ký sự cố tại đường ray bỏ hoang.
+Search maintenance storage for both service tools.	Tìm cả hai dụng cụ trong kho bảo trì.
+Isolate the main breaker before handling cables.	Ngắt cầu dao chính trước khi thao tác dây.
+Test continuity on each source cable.	Kiểm tra thông mạch từng dây nguồn.
+Replace the diagnosed open circuits.	Thay các dây đã xác định bị hở mạch.
+Restore the main breaker.	Bật lại cầu dao chính.
+GRID OFFLINE · isolate the breaker	LƯỚI ĐIỆN NGOẠI TUYẾN · hãy ngắt cầu dao
+BREAKER OFF · safe to service	CẦU DAO TẮT · có thể bảo trì
+BREAKER STATE INVALID · test the circuit first	TRẠNG THÁI CẦU DAO KHÔNG HỢP LỆ · kiểm tra mạch trước
+POWER RESTORED	ĐÃ KHÔI PHỤC ĐIỆN
+Select a diagnosed faulty cable.	Chọn dây đã xác định có lỗi.
+Recover spare cable from storage.	Lấy dây dự phòng trong kho.
+WIRE FAULT · diagnose and repair the cables	LỖI DÂY · chẩn đoán và sửa dây
+Destination occupied · disconnect it first	Đầu đích đã có dây · tháo dây trước
+CIRCUIT TEST PASSED · restore main breaker	MẠCH KIỂM TRA ĐẠT · bật lại cầu dao chính
+BREAKER STATE INVALID · turn breaker OFF	TRẠNG THÁI CẦU DAO KHÔNG HỢP LỆ · hãy tắt cầu dao
+Generator startup procedure	Quy trình khởi động máy phát
+Fit the spare fuse, then isolate the line before priming the fuel. Crank the engine before connecting the load.	Lắp cầu chì dự phòng, ngắt đường điện rồi mồi nhiên liệu. Khởi động động cơ trước khi nối tải.
+ISOLATOR	CẦU DAO CÁCH LY
+FUEL PUMP	BƠM NHIÊN LIỆU
+STARTER	BỘ KHỞI ĐỘNG
+START GENERATOR	KHỞI ĐỘNG MÁY PHÁT
+INSTALL FUSE	LẮP CẦU CHÌ
+Fit the spare fuse.	Lắp cầu chì dự phòng.
+Fit the spare fuse first.	Hãy lắp cầu chì dự phòng trước.
+Press RESET to retry the sequence.	Nhấn ĐẶT LẠI để thử lại trình tự.
+Next switch:	Công tắc tiếp theo:
+Press START GENERATOR.	Nhấn KHỞI ĐỘNG MÁY PHÁT.
+Fuse fitted · follow the maintenance procedure.	Đã lắp cầu chì · hãy làm theo quy trình bảo trì.
+Sequence fault · press RESET.	Sai trình tự · hãy nhấn ĐẶT LẠI.
+Sequence fault · press RESET and check the maintenance procedure.	Sai trình tự · nhấn ĐẶT LẠI và kiểm tra quy trình bảo trì.
+Startup interlocks ready · start generator.	Khóa liên động đã sẵn sàng · khởi động máy phát.
+Interlocks accepted	Khóa liên động hợp lệ
+Startup blocked · fit the fuse and complete the switch sequence.	Chưa thể khởi động · lắp cầu chì và hoàn thành trình tự công tắc.
+ONLINE · output stable	HOẠT ĐỘNG · đầu ra ổn định
+Interlocks reset · ready.	Đã đặt lại khóa liên động · sẵn sàng.
+Check the workers' outpost before servicing the generator.	Kiểm tra tiền đồn công nhân trước khi bảo trì máy phát.
+A spare fuse is required.	Cần có cầu chì dự phòng.
+Field journal	Nhật ký thực địa
+Read a document or equipment tag to record it here.	Đọc tài liệu hoặc nhãn thiết bị để ghi lại ở đây.
+Checkpoint marker	Mốc điểm lưu
+Checkpoint guide	Hướng dẫn điểm lưu
+Equipment identification	Nhận dạng thiết bị
+Security digit	Chữ số an ninh
+Technical log	NHẬT KÝ KỸ THUẬT
+Page A	Trang A
+Page B	Trang B
+Restart route:	Trình tự khởi động lại:
+Restart procedure	Quy trình khởi động lại
+Part A	Phần A
+Part B	Phần B
+Enter the checkpoint marker digits in ascending checkpoint order.	Nhập các chữ số trên mốc theo thứ tự điểm lưu tăng dần.
+Read the checkpoint markers in ascending order. See the guide.	Đọc các mốc theo thứ tự tăng dần. Xem hướng dẫn.
+Find the equipment tags and compare them with the maintenance restart route.	Tìm các nhãn thiết bị rồi đối chiếu với trình tự khởi động lại trong hồ sơ bảo trì.
+Find both technical log pages near the mining equipment.	Tìm cả hai trang nhật ký kỹ thuật gần thiết bị khai thác.
+Flow Pump	BƠM LƯU LƯỢNG
+Cooling Unit	BỘ LÀM MÁT
+Ventilation Unit	BỘ THÔNG GIÓ
+Ore Processor	BỘ XỬ LÝ QUẶNG
+Air System	HỆ THỐNG KHÍ
+Water System	HỆ THỐNG NƯỚC
+Pressure System	HỆ THỐNG ÁP SUẤT
+Ore System	HỆ THỐNG QUẶNG
+read checkpoint guide	đọc hướng dẫn điểm lưu
+read maintenance log	đọc nhật ký bảo trì
+inspect checkpoint marker	xem mốc điểm lưu
+Railway incident log	NHẬT KÝ SỰ CỐ ĐƯỜNG RAY
+The blast door lost power when the distribution panel failed. Recover a multimeter and spare cable from maintenance storage. Isolate the main breaker before service.	Cửa chống nổ mất điện khi bảng phân phối gặp sự cố. Lấy đồng hồ vạn năng và dây dự phòng trong kho bảo trì. Ngắt cầu dao chính trước khi thao tác.
+Service record B · destination demands	Hồ sơ bảo trì B · yêu cầu đầu đích
+Service record A	Hồ sơ bảo trì A
+Maintenance schematic	SƠ ĐỒ BẢO TRÌ
+The Iron Depth power grid is online. Chapter 03 · Coming soon.	Lưới điện Iron Depth đã hoạt động. Chương 03 · Sắp ra mắt.
+Locate both service records.	Tìm cả hai hồ sơ bảo trì.
+Review the maintenance schematic.	Xem lại sơ đồ bảo trì.
+Match each source signal to the destination requiring it.	Nối từng tín hiệu nguồn với đầu đích yêu cầu tín hiệu đó.
+Compare source and destination functions.	Đối chiếu chức năng của đầu nguồn và đầu đích.
+CABLE DISCONNECTED	ĐÃ THÁO DÂY
+ROUTING RESET · diagnostics and repairs retained	ĐÃ ĐẶT LẠI ĐẤU DÂY · giữ kết quả chẩn đoán và sửa chữa
+WIRE FAULT	LỖI DÂY
+OPEN CONNECTION	THIẾU KẾT NỐI
+WRONG ROUTING	ĐẤU DÂY SAI
+FUSE	CẦU CHÌ
+CHECKLIST	DANH SÁCH KIỂM TRA
+QUEST	NHIỆM VỤ
+QUEST COMPLETE	HOÀN THÀNH NHIỆM VỤ
+SELECT ITEM	CHỌN VẬT PHẨM
+YOUR JOURNEY ENDS HERE	HÀNH TRÌNH CỦA BẠN DỪNG TẠI ĐÂY
+Active mission	Nhiệm vụ đang diễn ra
+Cave access route	Đường vào hang
+MISSION SETUP	THIẾT LẬP NHIỆM VỤ
+CHECKPOINT REACHED	ĐÃ ĐẾN ĐIỂM LƯU
+CURRENT OBJECTIVE	MỤC TIÊU HIỆN TẠI
+ROUTE CLEARED	ĐÃ MỞ LỐI ĐI
+Field records	Hồ sơ thực địa
+FIND THE TOMB ENTRANCE	TÌM LỐI VÀO LĂNG
+FIT FUSE	LẮP CẦU CHÌ
+GAME PAUSED	TRÒ CHƠI ĐÃ TẠM DỪNG
+Investigate the workers' outpost.	Điều tra tiền đồn công nhân.
+New mission received	Đã nhận nhiệm vụ mới
+OUTPOST / SHIFT BOARD	TIỀN ĐỒN / BẢNG CA
+Press ESC to resume	Nhấn ESC để tiếp tục
+PROGRESS SAVED	ĐÃ LƯU TIẾN ĐỘ
+RESTART FOREST MISSION	CHƠI LẠI NHIỆM VỤ TRONG RỪNG
+RETRY	THỬ LẠI
+Scan relay (demo)	Quét trạm tiếp sóng (demo)
+Sector map	Bản đồ khu vực
+SPARE FUSE / 1 UNIT	CẦU CHÌ DỰ PHÒNG / 1 CÁI
+SPARE FUSE	CẦU CHÌ DỰ PHÒNG
+A replacement fuse for the generator.	Cầu chì thay thế cho máy phát điện.
+Stamina	Thể lực
+SUPPLIES	VẬT TƯ
+SUPPLY SHED	KHO VẬT TƯ
+THE ENTRANCE COMPLETED	ĐÃ HOÀN THÀNH CHƯƠNG LỐI VÀO
+TOMB ENTRANCE	LỐI VÀO LĂNG
+Vitals	Sinh hiệu
+YOU DIED	BẠN ĐÃ CHẾT
+White START    Amber objective / area    Green cave	Trắng: điểm đầu · Vàng: mục tiêu · Xanh: hang
+The security gate is offline. The generator is missing its fuse. Replacement stock is stored in the supply shed.	Cổng an ninh chưa có điện. Máy phát thiếu cầu chì. Linh kiện thay thế ở kho vật tư.
+REPLACEMENT FITTED · continuity pass	ĐÃ THAY DÂY · thông mạch đạt
+ROUTING UPDATED	ĐÃ CẬP NHẬT ĐẤU DÂY
+Approximate search areas and concise objectives. Use the documents and equipment tags to solve the puzzles. Hint after 60 s without progress.	Khu vực tìm kiếm gần đúng và mục tiêu ngắn gọn. Dùng tài liệu và nhãn thiết bị để giải đố. Có gợi ý sau 60 giây không tiến triển.
+Exact markers, a lit fuse and step guidance after reading the procedure. Field journal records discovered clues. Hint after 20 s without progress.	Có mốc chính xác, cầu chì phát sáng và hướng dẫn từng bước sau khi đọc quy trình. Nhật ký thực địa ghi lại manh mối. Có gợi ý sau 20 giây không tiến triển.
+Minimal objectives and no search markers. Revisit field documents and work out the procedure yourself. Directional hint after 120 s without progress.	Mục tiêu tối giản và không có mốc tìm kiếm. Xem lại tài liệu thực địa và tự xác định quy trình. Có gợi ý định hướng sau 120 giây không tiến triển.
+POWER ONLINE · SECURITY LOCK	ĐÃ CÓ ĐIỆN · KHÓA AN NINH
+POWER OFFLINE · CHECK GENERATOR	MẤT ĐIỆN · KIỂM TRA MÁY PHÁT
+Borderless	Không viền
+Performance	Hiệu năng
+Balanced	Cân bằng
+Quality	Chất lượng
+read technical log A	đọc nhật ký kỹ thuật A
+read technical log B	đọc nhật ký kỹ thuật B
+read the worker journal	đọc nhật ký công nhân
+inspect equipment tag	xem nhãn thiết bị
+recover spare fuse	lấy cầu chì dự phòng
+read startup procedure	đọc quy trình khởi động
+access generator controls	mở bảng điều khiển máy phát
+Access security terminal	truy cập thiết bị đầu cuối an ninh
+Shift 17	Ca 17
+Evacuation	Sơ tán
+TRAIL	ĐƯỜNG MÒN
+SHED	KHO
+POWER	ĐIỆN
+GATE	CỔNG
+EXPLORER	THÁM HIỂM
+SURVIVOR	SINH TỒN
+VETERAN	KỲ CỰU
+and unlock the security gate.	và mở khóa cổng an ninh.
+MAINTENANCE\nSTARTUP PROCEDURE	QUY TRÌNH\nKHỞI ĐỘNG BẢO TRÌ
+MAINTENANCE STARTUP PROCEDURE	QUY TRÌNH KHỞI ĐỘNG BẢO TRÌ
+GENERATOR CONTROL	ĐIỀU KHIỂN MÁY PHÁT
+EQUIPMENT TAG	NHÃN THIẾT BỊ
+FIELD RECORD	HỒ SƠ HIỆN TRƯỜNG
+KHARVOSS MINING  /  SECURITY GATE	KHARVOSS MINING  /  CỔNG AN NINH
+SECURITY GATE — CODE REQUIRED	CỔNG AN NINH — CẦN MÃ
+ACCESS	TRUY CẬP
+CLEAR	XÓA
+BACKSPACE	XÓA LÙI
+ENTER	NHẬP
+HIGH VOLTAGE	ĐIỆN ÁP CAO
+HIGH VOLTAGE\nPOWER DISTRIBUTION	ĐIỆN ÁP CAO\nPHÂN PHỐI ĐIỆN
+POWER DISTRIBUTION	PHÂN PHỐI ĐIỆN
+ELECTRICAL CONTROL	ĐIỀU KHIỂN ĐIỆN
+SERVICE RECORD B	HỒ SƠ BẢO TRÌ B
+DEEP MINE PASSAGE	LỐI XUỐNG MỎ SÂU
+SECURITY BLAST DOOR	CỬA CHỐNG NỔ
+MAINTENANCE STORAGE	KHO BẢO TRÌ
+THE IRON DEPTH / MINE ENTRANCE	THE IRON DEPTH / LỐI VÀO MỎ
+KHARVOSS  /  EXTRACTION SECTOR 01	KHARVOSS  /  KHU KHAI THÁC 01
+KHARVOSS MINING CORP. / FIELD RECORDS	KHARVOSS MINING CORP. / HỒ SƠ HIỆN TRƯỜNG
+Kharvoss forest / Demo route	Rừng Kharvoss / Đường thử
+Kharvoss route / Demo	Đường qua Kharvoss / Demo
+Press E to read startup procedure	Nhấn E để đọc quy trình khởi động
+Press E to access generator panel	Nhấn E để mở bảng điều khiển máy phát
+Press E to read worker journal	Nhấn E để đọc nhật ký công nhân
+Press E to take spare fuse	Nhấn E để lấy cầu chì dự phòng
+Press E to read technical log A	Nhấn E để đọc nhật ký kỹ thuật A
+Press E to read technical log B	Nhấn E để đọc nhật ký kỹ thuật B
+Press E to read checkpoint guide	Nhấn E để đọc hướng dẫn điểm lưu
+Press E to read maintenance log	Nhấn E để đọc nhật ký bảo trì
+Press E to inspect checkpoint marker	Nhấn E để xem mốc điểm lưu
+Press E to inspect equipment tag	Nhấn E để xem nhãn thiết bị
+END / ROUTE CLEARED	KẾT THÚC / ĐÃ MỞ LỐI ĐI
+THE SILENT OUTPOST	TIỀN ĐỒN TĨNH LẶNG
+MAINTENANCE LOG\nRESTART ROUTE	NHẬT KÝ BẢO TRÌ\nTRÌNH TỰ KHỞI ĐỘNG
+TECHNICAL LOG\nPAGE A	NHẬT KÝ KỸ THUẬT\nTRANG A
+TECHNICAL LOG\nPAGE B	NHẬT KÝ KỸ THUẬT\nTRANG B
+WORKER JOURNAL\nShift 17 • Evacuation	NHẬT KÝ CÔNG NHÂN\nCa 17 • Sơ tán
+TRAIL  →  SHED\nPOWER  →  GATE	ĐƯỜNG MÒN  →  KHO\nĐIỆN  →  CỔNG
+RESTART ROUTE	TRÌNH TỰ KHỞI ĐỘNG
+Restart route: FLOW → COOLING → VENTILATION → ORE.	Trình tự khởi động: LƯU LƯỢNG → LÀM MÁT → THÔNG GIÓ → QUẶNG.
+AIR is first.	KHÍ đứng đầu.
+WATER follows AIR immediately.	NƯỚC đứng ngay sau KHÍ.
+PRESSURE follows WATER immediately.	ÁP SUẤT đứng ngay sau NƯỚC.
+ORE is last.	QUẶNG đứng cuối.
+Service record A · source signals	Hồ sơ bảo trì A · tín hiệu đầu nguồn
+Check the outpost.	Kiểm tra tiền đồn.
+Look for spare stock.	Tìm vật tư dự phòng.
+Look for service records.	Tìm hồ sơ bảo trì.
+Inspect the mining equipment.	Kiểm tra thiết bị khai thác.
+Follow the trail.	Đi theo đường mòn.
+Check the abandoned workers' outpost.	Kiểm tra tiền đồn công nhân bỏ hoang.
+The supply shed may contain replacement parts.	Kho vật tư có thể chứa linh kiện thay thế.
+Read the generator startup procedure beside the control panel.	Đọc quy trình khởi động máy phát cạnh bảng điều khiển.
+Inspect the equipment identification plates and the maintenance log.	Kiểm tra nhãn nhận dạng thiết bị và nhật ký bảo trì.
+Follow the path beyond the gate to the cave.	Đi theo lối bên kia cổng để đến hang.
+Return to the gate terminal.	Quay lại thiết bị đầu cuối ở cổng.
+Hydraulic pump	Bơm thủy lực
+Cooling system	Hệ thống làm mát
+Resonance regulator	Bộ điều chỉnh cộng hưởng
+Drive coupling	Khớp nối truyền động
+Coolant regulator valve	Van điều tiết chất làm mát
+Resonance sensor	Cảm biến cộng hưởng
+PRESSURE OUT OF RANGE	ÁP SUẤT NGOÀI DẢI
+COOLANT FLOW INVALID	LƯU LƯỢNG LÀM MÁT SAI
+RESONANCE UNSTABLE	CỘNG HƯỞNG KHÔNG ỔN ĐỊNH
+SYSTEM OFFLINE	HỆ THỐNG NGOẠI TUYẾN
+DIAGNOSTICS READY	ĐÃ CÓ KẾT QUẢ CHẨN ĐOÁN
+REPLACEMENT PART RECOVERED	ĐÃ THU ĐƯỢC PHỤ TÙNG
+SAFETY LOCKOUT ENGAGED	ĐÃ KHÓA NGUỒN AN TOÀN
+SAFETY LOCKOUT RELEASED	ĐÃ NHẢ KHÓA NGUỒN
+DAMAGED PART REMOVED	ĐÃ THÁO CHI TIẾT HỎNG
+PART MISSING	THIẾU PHỤ TÙNG
+REMOVE THE DAMAGED PART FIRST	HÃY THÁO CHI TIẾT HỎNG TRƯỚC
+INCOMPATIBLE REPLACEMENT	PHỤ TÙNG KHÔNG TƯƠNG THÍCH
+REPLACEMENT INSTALLED	ĐÃ LẮP PHỤ TÙNG
+CALIBRATION CHANGED	ĐÃ ĐỔI THÔNG SỐ HIỆU CHỈNH
+MODULE NOT REPAIRED	MÔ-ĐUN CHƯA ĐƯỢC SỬA
+READ THE SERVICE RECORDS	HÃY ĐỌC HỒ SƠ BẢO TRÌ
+CALIBRATION ORDER INVALID	SAI TRÌNH TỰ HIỆU CHỈNH
+CALIBRATION STEP VERIFIED	ĐÃ XÁC NHẬN BƯỚC HIỆU CHỈNH
+CALIBRATION RESET	ĐÃ ĐẶT LẠI HIỆU CHỈNH
+SYSTEM TEST PASSED	HỆ THỐNG ĐẠT KIỂM TRA
+STABILIZER ONLINE	BỘ ỔN ĐỊNH ĐÃ HOẠT ĐỘNG
+PASS THE SYSTEM TEST FIRST	HÃY KIỂM TRA HỆ THỐNG TRƯỚC
+READ THE INCIDENT LOG AND RUN DIAGNOSTICS	HÃY ĐỌC NHẬT KÝ SỰ CỐ VÀ CHẠY CHẨN ĐOÁN
+ENGAGE SAFETY LOCKOUT FIRST	HÃY KHÓA NGUỒN AN TOÀN TRƯỚC
+Containment failed after a pressure surge. Diagnose the machine before collecting spares.	Hệ thống cách ly hỏng sau một đợt tăng áp. Hãy chẩn đoán máy trước khi lấy phụ tùng.
+Finish with resonance after the coolant loop stabilizes.	Hiệu chỉnh cộng hưởng sau khi vòng làm mát ổn định.
+Isolate power before removing parts. Fit matching spares before calibration.	Cô lập nguồn trước khi tháo chi tiết. Lắp đúng phụ tùng rồi mới hiệu chỉnh.
+Start with hydraulic pressure, then set coolant flow.	Bắt đầu bằng áp suất thủy lực, sau đó đặt lưu lượng làm mát.
+Rated setpoint minus 2:	Giá trị định mức trừ 2:
+Operating setpoint:	Giá trị vận hành:
+The Iron Depth power grid is online.	Lưới điện Iron Depth đã hoạt động.
+Press E to interact	Nhấn E để tương tác
+Purgatory Gate reached	Đã tới Cổng Purgatory
+Stabilizer incident log	Nhật ký sự cố bộ ổn định
+Stabilizer service record A	Hồ sơ bảo trì bộ ổn định A
+Stabilizer service record B	Hồ sơ bảo trì bộ ổn định B
+Diagnostics panel	Bảng chẩn đoán
+Containment stabilizer	Bộ ổn định cách ly
+Hint recharging	Gợi ý đang hồi
+Read the incident log and diagnose the machine.	Đọc nhật ký sự cố và chẩn đoán máy.
+Follow the amber markers to the spares beside the main rails.	Theo các đèn hổ phách tới phụ tùng cạnh đường ray chính.
+Look for marked spare cases beside the route.	Tìm các hộp phụ tùng có nhãn dọc tuyến.
+Isolate power and match each spare to its socket.	Cô lập nguồn và lắp đúng phụ tùng vào từng ổ.
+Compare both service records before committing calibration.	Đối chiếu cả hai hồ sơ trước khi xác nhận hiệu chỉnh.
+Use the service record to calibrate the repaired modules.	Dùng hồ sơ bảo trì để hiệu chỉnh các mô-đun đã sửa.
+Restore power after the successful test.	Khôi phục nguồn sau khi chạy thử thành công.
+Investigate the failed stabilizer	Điều tra bộ ổn định bị hỏng
+Recover replacement components	Thu thập phụ tùng thay thế
+Repair the stabilizer modules	Sửa các mô-đun ổn định
+Calibrate the containment system	Hiệu chỉnh hệ thống cách ly
+Open the bulkhead and reach the gate	Mở cửa chắn và tới Cổng Purgatory
+Kharvoss deep route	Tuyến mỏ sâu Kharvoss
+THE LAST STABILIZER	BỘ ỔN ĐỊNH CUỐI CÙNG
+REPLACEMENT PARTS	PHỤ TÙNG THAY THẾ
+THE PURGATORY GATE	CỔNG PURGATORY
+CONTAINMENT STABILIZER CONTROL	ĐIỀU KHIỂN BỘ ỔN ĐỊNH CÁCH LY
+SYSTEM STATUS	TRẠNG THÁI HỆ THỐNG
+MODULE DIAGNOSTICS	CHẨN ĐOÁN MÔ-ĐUN
+RUN DIAGNOSTICS	CHẠY CHẨN ĐOÁN
+REMOVE DAMAGED PART	THÁO CHI TIẾT HỎNG
+INSTALL SELECTED PART	LẮP PHỤ TÙNG ĐÃ CHỌN
+CALIBRATION	HIỆU CHỈNH
+VERIFY CALIBRATION STEP	XÁC NHẬN BƯỚC HIỆU CHỈNH
+TEST SYSTEM	CHẠY THỬ HỆ THỐNG
+RESET CALIBRATION	ĐẶT LẠI HIỆU CHỈNH
+RESTORE POWER	KHÔI PHỤC NGUỒN
+ENGAGE SAFETY LOCKOUT	KHÓA NGUỒN AN TOÀN
+SERVICEABLE	CÒN TỐT
+REPAIRED	ĐÃ SỬA
+SOCKET EMPTY	Ổ LẮP TRỐNG
+DAMAGED MODULE	MÔ-ĐUN HỎNG
+NO SPARES IN INVENTORY	CHƯA CÓ PHỤ TÙNG
+IN RANGE	TRONG DẢI
+OUT OF RANGE	NGOÀI DẢI
+VERIFIED	ĐÃ XÁC NHẬN
+Abandoned maintenance station	Trạm bảo trì bỏ hoang
+Stabilizer repair room	Phòng sửa bộ ổn định
+Deep mining tunnel	Đường hầm mỏ sâu
+Security bulkhead	Cửa chắn an ninh
+Purgatory Gate cavern	Đại hang Cổng Purgatory
+Encounter threshold	Ngưỡng khu vực chạm trán

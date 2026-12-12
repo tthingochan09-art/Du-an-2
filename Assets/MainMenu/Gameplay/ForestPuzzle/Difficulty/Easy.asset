@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 906b65101782cac40a77eb0fb1dfc411, type: 3}
+  m_Name: Easy
+  m_EditorClassIdentifier: Assembly-CSharp::DifficultyProfile
+  difficulty: 0
+  hintDelaySeconds: 20
+  hintDetailLevel: 2
+  showExactObjectiveMarkers: 1
+  showApproximateObjectiveArea: 0
+  highlightImportantInteractables: 1
+  showGeneratorStepAssistance: 1
+  showCodeClueAssistance: 1
+  questDescriptionDetail: 2
+  autoRecordCluesInJournal: 1
+  description: Exact markers, a lit fuse and step guidance after reading the procedure. Field journal records discovered clues. Hint after 20 s without progress.
+  clues:
+  - sceneSlot: 1
+    label: Checkpoint 01
+    routeLabel: CHECKPOINT 01
+  - sceneSlot: 2
+    label: Checkpoint 02
+    routeLabel: CHECKPOINT 02
+  - sceneSlot: 3
+    label: Checkpoint 03
+    routeLabel: CHECKPOINT 03
+  - sceneSlot: 4
+    label: Checkpoint 04
+    routeLabel: CHECKPOINT 04
+  maintenancePageOne: Enter the checkpoint marker digits in ascending checkpoint order.
+  codeHint: Read the checkpoint markers in ascending order. See the guide.
